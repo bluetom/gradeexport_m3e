@@ -41,3 +41,5 @@ $string['groupsort_help'] = 'Die Ausgabe der TeilnehmerInnen erfolgt gruppenweis
 $string['less'] = 'kleiner als';
 $string['greater'] = 'grösser als';
 $string['equal'] = 'gleich';
+$string['m3e:publish'] = 'm3e Export veröffentlichen';
+$string['m3e:view'] = 'm3e Export sehen';

@@ -41,3 +41,5 @@ $string['groupsort_help'] = 'The exported list of participants is sorted by grou
 $string['less'] = 'less than';
 $string['greater'] = 'greater than';
 $string['equal'] = 'equals';
+$string['m3e:publish'] = 'm3e export publish';
+$string['m3e:view'] = 'm3e export view';
