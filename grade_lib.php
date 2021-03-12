@@ -189,7 +189,7 @@ class m3e_graded_users_iterator {
                                      WHERE g.courseid = :courseid2 AND gm.userid = u.id limit 1)
                         ELSE CONCAT((SELECT g.name FROM {groups_members} gm 
                                      INNER JOIN {groups} g ON gm.groupid = g.id
-                                     WHERE g.courseid = :courseid3 AND gm.userid = u.id limit 1)
+                                     WHERE g.courseid = :courseid3 AND gm.userid = u.id order by g.id asc limit 1)
                                         , '" . get_string('morethanonegroup', 'gradeexport_m3e') . "')
                         END as groupname
                        ";
