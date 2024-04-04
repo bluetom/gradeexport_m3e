@@ -32,7 +32,13 @@ $context = context_course::instance($id);
 
 require_capability('moodle/grade:export', $context);
 
-print_grade_page_head($COURSE->id, 'export', 'm3e', get_string('exportto', 'grades') . ' ' . get_string('pluginname', 'gradeexport_m3e'));
+$actionbar = new \core_grades\output\export_action_bar($context, null, 'm3e');
+print_grade_page_head($COURSE->id,
+    'export',
+    'm3e',
+    get_string('exportto', 'grades') . ' ' . get_string('pluginname', 'gradeexport_m3e'),
+    false, false, true, null, null, null, $actionbar
+);
 m3e_export_verify_grades($COURSE->id);
 
 if (!empty($CFG->gradepublishing)) {
